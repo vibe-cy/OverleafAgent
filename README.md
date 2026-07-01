@@ -14,6 +14,41 @@ The workflow is designed for students and early-career candidates who want a cle
 
 ## Quick Start
 
+### Python Agent Loop
+
+Install the project:
+
+```bash
+pip install -e .
+```
+
+Set your OpenAI API key:
+
+```bash
+export OPENAI_API_KEY="your-api-key"
+```
+
+Run the agent:
+
+```bash
+python3 -m overleaf_agent --input resume.pdf --target "data analyst internship" --out outputs
+```
+
+The agent writes:
+
+- `outputs/facts.json`
+- `outputs/cv_draft.md`
+- `outputs/resume.tex`
+- `outputs/overleaf_steps.md`
+
+You can also use text input:
+
+```bash
+python3 -m overleaf_agent --input resume.md --target "master's application" --out outputs
+```
+
+### Custom GPT Version
+
 1. Open ChatGPT or your preferred agent builder.
 2. Copy the instructions from [agent/custom-gpt-instructions.md](agent/custom-gpt-instructions.md).
 3. Upload a Chinese resume PDF or paste resume text.
@@ -61,6 +96,18 @@ Please generate complete Overleaf-ready LaTeX code for this English CV. Use a cl
 ## Repository Structure
 
 ```text
+overleaf_agent/
+  cli.py                       Command-line entry point
+  loop.py                      Agent loop: extract -> draft -> latex -> review -> save
+  llm.py                       OpenAI Responses API wrapper
+  pdf.py                       PDF/text input reader
+  prompts.py                   Prompt templates
+  latex.py                     LaTeX cleanup and validation helpers
+  files.py                     Output file helpers
+tests/
+  test_latex.py
+  test_loop.py
+  test_input_reader.py
 agent/
   custom-gpt-instructions.md  Custom GPT builder instructions
   system-prompt.md            Portable system prompt for other agents
