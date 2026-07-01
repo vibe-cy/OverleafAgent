@@ -1,0 +1,67 @@
+\documentclass[10pt,letterpaper]{article}
+
+\usepackage[margin=0.65in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{tabularx}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\setlist[itemize]{leftmargin=1.2em, itemsep=2pt, topsep=2pt}
+
+\titleformat{\section}{\large\bfseries}{}{0pt}{}[\titlerule]
+\titlespacing*{\section}{0pt}{8pt}{4pt}
+
+\newcommand{\resumeHeader}[4]{
+  {\LARGE \textbf{#1}}\\
+  #2 \quad | \quad \href{mailto:#3}{#3} \quad | \quad #4
+}
+
+\newcommand{\resumeEntry}[4]{
+  \textbf{#1} \hfill #2\\
+  \textit{#3} \hfill \textit{#4}
+}
+
+\begin{document}
+
+\resumeHeader
+{Your Name}
+{City, Country}
+{email@example.com}
+{+1 000 000 0000 | linkedin.com/in/yourname}
+
+\section*{Education}
+\resumeEntry{University Name}{Sep 2022 -- Jun 2026}{B.A./B.S. in Major}{City, Country}
+\begin{itemize}
+  \item GPA: 3.8/4.0; relevant coursework: Data Structures, Machine Learning, Statistics.
+\end{itemize}
+
+\section*{Experience}
+\resumeEntry{Company Name}{Jun 2025 -- Aug 2025}{Role Title}{City, Country}
+\begin{itemize}
+  \item Built and maintained a data analysis workflow to support weekly business reporting.
+  \item Collaborated with cross-functional teammates to identify user pain points and summarize findings for product decisions.
+\end{itemize}
+
+\section*{Projects}
+\resumeEntry{Project Name}{Mar 2025 -- May 2025}{Independent / Course Project}{}
+\begin{itemize}
+  \item Designed a prototype that solved a clearly defined user or business problem.
+  \item Implemented core features using Python, SQL, and data visualization tools.
+\end{itemize}
+
+\section*{Skills}
+\textbf{Programming:} Python, SQL, JavaScript\\
+\textbf{Tools:} Excel, Git, Tableau, Figma\\
+\textbf{Languages:} Mandarin Chinese, English
+
+\section*{Awards}
+\begin{itemize}
+  \item Award Name, Issuing Organization, 2025.
+\end{itemize}
+
+\end{document}

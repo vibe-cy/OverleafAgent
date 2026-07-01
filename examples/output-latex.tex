@@ -1,0 +1,64 @@
+\documentclass[10pt,letterpaper]{article}
+
+\usepackage[margin=0.65in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlist[itemize]{leftmargin=1.2em, itemsep=2pt, topsep=2pt}
+
+\titleformat{\section}{\large\bfseries}{}{0pt}{}[\titlerule]
+\titlespacing*{\section}{0pt}{8pt}{4pt}
+
+\newcommand{\resumeHeader}[4]{
+  {\LARGE \textbf{#1}}\\
+  #2 \quad | \quad \href{mailto:#3}{#3} \quad | \quad #4
+}
+
+\newcommand{\resumeEntry}[4]{
+  \textbf{#1} \hfill #2\\
+  \textit{#3} \hfill \textit{#4}
+}
+
+\begin{document}
+
+\resumeHeader
+{Li Ming}
+{Shanghai, China}
+{liming@example.com}
+{+86 138 0000 0000}
+
+\section*{Education}
+\resumeEntry{Shanghai University}{Sep 2022 -- Jun 2026}{B.S. in Computer Science}{Shanghai, China}
+
+\section*{Experience}
+\resumeEntry{BrightData Technology}{Jun 2025 -- Aug 2025}{Data Analyst Intern}{Shanghai, China}
+\begin{itemize}
+  \item Cleaned and organized sales data using Excel and Python to support weekly business reporting.
+  \item Created recurring reports that summarized sales trends and user behavior insights for the product team.
+  \item Collaborated with teammates to translate data findings into clear recommendations for product discussions.
+\end{itemize}
+
+\section*{Projects}
+\resumeEntry{Campus Second-Hand Trading Mini Program}{Mar 2025 -- May 2025}{Project Developer}{}
+\begin{itemize}
+  \item Built product listing and search pages using JavaScript and the WeChat Mini Program framework.
+  \item Designed a simple user flow in Figma to improve browsing, posting, and search interactions.
+  \item Organized feature requirements and implemented core pages for a student-focused resale use case.
+\end{itemize}
+
+\section*{Skills}
+\textbf{Programming:} Python, SQL, JavaScript\\
+\textbf{Tools:} Excel, Tableau, Git, Figma\\
+\textbf{Languages:} Mandarin Chinese, English
+
+\section*{Awards}
+\begin{itemize}
+  \item University Second-Class Scholarship, Shanghai University, 2024.
+\end{itemize}
+
+\end{document}
