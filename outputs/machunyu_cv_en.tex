@@ -1,0 +1,134 @@
+\documentclass[10pt,a4paper]{article}
+
+\usepackage[margin=0.58in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[hidelinks]{hyperref}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{microtype}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\setlist[itemize]{leftmargin=1.25em, itemsep=1.5pt, topsep=2pt, parsep=0pt}
+\titleformat{\section}{\large\bfseries}{}{0pt}{}[\titlerule]
+\titlespacing*{\section}{0pt}{7pt}{4pt}
+
+\newcommand{\entry}[4]{
+  \textbf{#1} \hfill #2\\
+  \textit{#3} \hfill \textit{#4}
+}
+
+\newcommand{\project}[4]{
+  \textbf{#1} \hfill #2\\
+  \textit{#3} \hfill \textit{#4}
+}
+
+\begin{document}
+
+\begin{center}
+  {\LARGE \textbf{Chunyu Ma}}\\[3pt]
+  \textbf{AI Full-Stack Engineer}\\[3pt]
+  Beijing, China \quad | \quad +86 166 3123 9121 \quad | \quad
+  \href{mailto:16631239121@163.com}{16631239121@163.com}\\
+  WeChat: 16631239121 \quad | \quad 7 years of experience \quad | \quad CET-6
+\end{center}
+
+\section*{Professional Summary}
+AI-focused full-stack engineer with 7 years of experience in frontend and backend development,
+AI application engineering, developer productivity platforms, and agentic workflows. Experienced
+in independently delivering products from design and implementation through testing and deployment.
+Strong background in Vue, Node.js, NestJS, TypeScript, MCP-based service integration, Agent Loop
+orchestration, document processing, natural-language BI, and AI-assisted development.
+
+\section*{Core Skills}
+\begin{itemize}
+  \item \textbf{AI Engineering:} Agent Loop, tool calling, planner design, context management, human-in-the-loop workflows, LLM application integration, prompt engineering, MCP.
+  \item \textbf{Frontend:} Vue 3, React 18, Angular, TypeScript, JavaScript, Vite, Webpack, Pinia, Arco Design, Taro, ECharts, Canvas, WebView, VS Code Extension API.
+  \item \textbf{Backend:} Node.js, NestJS, Python, Java, C\#, RESTful APIs, MySQL, Redis, Zod, SQL Parser, EXPLAIN.
+  \item \textbf{Media and Documents:} FFmpeg, TTS, PPT parsing, OCR, OnlyOffice, WPS, PDF, Word, Excel, OFD, TIF, OpenCV.js, pdf-lib.
+  \item \textbf{Engineering:} Git, pnpm Monorepo, CI/CD, AST parsing, custom Loader/Plugin development, SDK design, technical documentation, automated testing.
+\end{itemize}
+
+\section*{Professional Experience}
+
+\entry{Bairong Yunchuang Technology Co., Ltd.}{Jan 2021 -- Present}{Full-Stack Engineer}{Beijing, China}
+\begin{itemize}
+  \item Deliver frontend and full-stack features across layout, reusable component design, interaction logic, API integration, testing, and iterative product delivery.
+  \item Use Claude Code, Codex, Cursor, and other AI development tools for implementation, debugging, business logic generation, styling, API scaffolding, documentation, test-case completion, and repetitive-task automation.
+  \item Build AI-assisted development workflows based on OpenSpec, AST parsing, SDK API extraction, and Cursor Skills distribution to improve engineering consistency and delivery efficiency.
+  \item Develop Node.js/NestJS services for MCP-based AI capability integration, including tool packaging, protocol integration, session management, and authorization control.
+  \item Collaborate with product, design, and engineering teams to accelerate solution validation, version iteration, and delivery.
+\end{itemize}
+
+\entry{Beijing Representative Office of Fidakang Co., Ltd. (U.S.)}{Oct 2019 -- Jan 2021}{Frontend Engineer}{Beijing, China}
+\begin{itemize}
+  \item Developed frontend pages, reusable components, data interaction, parsing, and rendering for business applications.
+  \item Participated in technical research, shared implementation practices, and maintained consistent development standards.
+\end{itemize}
+
+\section*{Selected Projects}
+
+\project{Rongke Planet AI Video Generation Platform}{Mar 2025 -- Jan 2026}{Project Lead}{Vue 3, NestJS, TypeScript, MySQL, Redis, FFmpeg, TTS, Agent Loop}
+\begin{itemize}
+  \item Independently designed and delivered an AI-powered platform that converts PowerPoint presentations into narrated educational videos, covering product design, frontend, backend, testing, and deployment.
+  \item Built the end-to-end generation pipeline for PPT parsing, slide rendering, script generation, text-to-speech, timeline construction, subtitle timing, and video rendering.
+  \item Designed an Agent Loop orchestration model based on \textit{Context $\rightarrow$ Plan $\rightarrow$ Tool Execute $\rightarrow$ Context Patch $\rightarrow$ Next Step}, enabling multi-step task continuation.
+  \item Implemented a unified agent context model for PPT metadata, user preferences, slide structure, scripts, audio assets, subtitle timelines, video outputs, execution history, and errors.
+  \item Built a Tool Registry that decouples PPT parsing, image conversion, script generation, TTS, timeline construction, and video rendering for future tool expansion.
+  \item Implemented an LLM planner with deterministic rule-based fallback, plus a human-in-the-loop script confirmation step before TTS and video synthesis.
+  \item Reduced video generation time from several hours to 10--30 minutes, reduced per-video cost to RMB 1.5, and improved content production efficiency by more than 10x. Contributed to 3 AI-related invention patent applications.
+\end{itemize}
+
+\project{Bairong Baicha Intelligent Document Platform}{Dec 2024 -- Present}{Project Lead}{Vue 3, TypeScript, Vite, OnlyOffice, WPS, OCR, Canvas}
+\begin{itemize}
+  \item Built a reusable intelligent document processing and unified preview platform for contract review and document recognition workflows.
+  \item Modified and wrapped the open-source OnlyOffice codebase for enterprise document preview scenarios and designed an abstraction layer supporting interchangeable WPS and OnlyOffice engines.
+  \item Developed a Vue 3 component SDK for online preview of PDF, Word, Excel, image, OFD, and TIF files, addressing format compatibility before OCR and intelligent recognition.
+  \item Published standardized components, integration documentation, and best practices internally for reuse across multiple project teams.
+\end{itemize}
+
+\project{Link Works AI Collaboration Platform}{Dec 2024 -- Present}{Core Developer}{Vue 3, TypeScript, Vite, Pinia, Arco Design, NestJS, MySQL, Redis}
+\begin{itemize}
+  \item Developed a collaborative AI engineering platform combining Cursor/VS Code extensions, a Web workbench, and server-side productivity analytics for 10+ business teams.
+  \item Built IDE-side navigation and WebView features and connected IDE interactions with the Web workbench.
+  \item Designed commit-level AI-versus-human code attribution using Git Diff, hook events, and baseline snapshots, with real-time status-bar display and submission reporting.
+  \item Unified local collection, server reporting, and visualization of token usage across Cursor, Claude, Codex, and Qwen.
+\end{itemize}
+
+\project{HR Conversational BI Agent}{Dec 2025 -- Feb 2026}{Core Developer}{Vue 3, TypeScript, Node.js, LLM, Zod, MySQL, ECharts}
+\begin{itemize}
+  \item Built a natural-language BI Agent for attendance, overtime, turnover, and onboarding analysis without requiring users to write SQL.
+  \item Designed the workflow from intent extraction and missing-parameter clarification to SQL generation, query execution, and ECharts visualization.
+  \item Constrained LLM outputs with Zod and standardized SQL, query fields, and chart-type responses; added automatic SQL correction using execution-error context.
+  \item Implemented three-layer SQL validation using syntax parsing, schema pre-validation, and EXPLAIN plan checks to prevent invalid or high-risk slow queries.
+\end{itemize}
+
+\project{Bairong Baicha Contract Review Mini Program}{Apr 2026 -- Present}{Project Lead}{Taro, React 18, TypeScript, OpenCV.js, pdf-lib}
+\begin{itemize}
+  \item Built a WeChat Mini Program for contract scanning, file upload, OCR parsing, AI review, risk-result presentation, and review-record management.
+  \item Implemented multi-entry import from camera, photo album, and WeChat files, followed by upload, contract parsing, OCR, review configuration, task creation, and result navigation.
+  \item Developed dynamic review forms, unified request and authorization handling, status polling, document preview, and OpenCV.js edge/corner detection utilities.
+\end{itemize}
+
+\project{Carity Nonprofit Service Platform}{Oct 2019 -- Dec 2020}{Frontend Developer}{Angular, C\#, RxJS}
+\begin{itemize}
+  \item Developed data interaction, parsing, rendering, shared components, and feature pages for a nonprofit platform supporting reporting, health assessment, and exchange-rate calculation.
+  \item Contributed to C\# backend services and used RxJS to manage application data flows.
+\end{itemize}
+
+\section*{Education}
+\entry{China Agricultural University}{Sep 2023 -- Jun 2025}{Master of Business Administration (MBA)}{Beijing, China}
+\entry{North University of China}{Sep 2014 -- Jun 2018}{B.A. in International Economics and Trade}{Taiyuan, China}
+
+\section*{Additional Information}
+\begin{itemize}
+  \item \textbf{Patents:} 4 invention patents listed on the original resume; 3 additional AI-related invention patent applications associated with the Rongke Planet project.
+  \item \textbf{Languages:} Mandarin Chinese (native), English (CET-6).
+  \item \textbf{Strengths:} Fast learner, adaptable, responsible, collaborative, and capable of independently delivering product design, development, testing, and deployment.
+\end{itemize}
+
+\end{document}
